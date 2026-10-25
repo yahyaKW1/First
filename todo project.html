@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To do</title>
+  <link rel="stylesheet" href="todo%20project.css">
+</head>
+<body>
+  <main>
+    <h1>To do</h1>
+
+    <form id="add-form">
+      <input id="new-task" type="text" placeholder="What needs doing?" autocomplete="off" aria-label="New task">
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="list"></ul>
+
+    <p id="empty" hidden>Nothing here. Add your first task above.</p>
+
+    <footer id="footer" hidden>
+      <span id="count"></span>
+      <button id="clear" type="button">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="todo%20project.js"></script>
+</body>
+</html>
