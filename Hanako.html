@@ -220,7 +220,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 32px;
-      margin-bottom: 65px;
+      margin-bottom: 40px;
     }
 
     .polaroid {
@@ -261,6 +261,26 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    /* Banner Photo below the 3 Polaroids */
+    .banner-photo {
+      background: #fdfbf7;
+      color: #2b2b2b;
+      padding: 14px 14px 28px;
+      border-radius: 4px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+      margin-bottom: 65px;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .banner-photo:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.6);
+    }
+
+    .banner-photo .photo-frame {
+      aspect-ratio: 16 / 9;
     }
 
     /* Shows placeholder text if you haven't added an image yet */
@@ -366,7 +386,7 @@
   <div id="lock-screen" aria-label="Name lock screen">
     <div class="lock-card" id="lock-card">
       <div class="lock-title">Private Gift</div>
-      <p class="lock-subtitle">Type your name to open.</p>
+      <p class="lock-subtitle">Type her name to open.</p>
       <form class="lock-form" id="unlock-form" autocomplete="off">
         <input
           type="text"
@@ -398,16 +418,16 @@
       <section class="letter-card">
         <h2>A Little Note For You ❤️</h2>
         <p>
-          I just wanted to take a moment this christmas to tell you how much you truly mean to me,
+          I just wanted to take a moment this Christmas to tell you how much you truly mean to me.
           You have this effortless way of making even the most ordinary days feel special, warmer, and brighter just by being in them.
         </p>
         <p>
           Thank you for your kindness, your laugh, your patience, and the way you make me feel so lucky to have you by my side.
-          every memory we've made together and been making is something i genuinely treasure, and I can't wait for all the moments still ahead of us my love.
+          Every memory we've made together is something I genuinely treasure, and I can't wait for all the moments still ahead of us.
         </p>
         <p>
           I hope your Christmas is as sweet, peaceful, and unforgettable as you are.
-          you deserve all the happiness in the world today my queen.
+          You deserve all the happiness in the world—today and always.
         </p>
         <div class="signature">Always yours, Cole</div>
       </section>
@@ -440,9 +460,18 @@
             <img src="Screenshot_20261223_135258_Gallery.jpg" alt="Her photo 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
             <div class="placeholder-text" style="display:none;">Missing <strong>Screenshot_20261223_135258_Gallery.jpg</strong></div>
           </div>
-          <div class="caption">My favorite gothic gf</div>
+          <div class="caption">My favorite gothic girlfriend</div>
         </div>
 
+      </section>
+
+      <!-- BANNER PHOTO: Put your image in the same folder and replace "banner.jpg" -->
+      <section class="banner-photo">
+        <div class="photo-frame">
+          <img src="Screenshot_20260925_235217_TikTok.jpg" alt="Banner photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <div class="placeholder-text" style="display:none;">Replace <strong>banner.jpg</strong> with your picture</div>
+        </div>
+        <div class="caption">My favorite picture, And the first picture i saw of you.</div>
       </section>
 
       <!-- Short Compliments -->
@@ -468,7 +497,7 @@
       <div class="surprise-wrap">
         <button class="btn" onclick="showNote()">Tap for a little reminder</button>
         <p id="secret-note">
-          You are deeply loved, appreciated, and the greatest gift I could ever ask for my love. Merry Christmas! 🎄❤️
+          You are deeply loved, appreciated, and the greatest gift I could ever ask for. Merry Christmas! 🎄❤️
         </p>
       </div>
 
